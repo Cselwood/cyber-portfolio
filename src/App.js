@@ -658,7 +658,7 @@ export default function App() {
               </nav>
               <a
                 className="button"
-                href="/ChrisSelwoodCV_2027.docx"
+                href={`${process.env.PUBLIC_URL}/ChrisSelwoodCV_2027.docx`}
                 download="ChrisSelwoodCV_2027.docx"
               >
                 Download CV
@@ -803,7 +803,7 @@ export default function App() {
           <div className="actions">
             <a
               className="button"
-              href="/ChrisSelwoodCV_2027.docx"
+              href={`${process.env.PUBLIC_URL}/ChrisSelwoodCV_2027.docx`}
               download="ChrisSelwoodCV_2027.docx"
             >
               Download CV
