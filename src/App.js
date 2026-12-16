@@ -9,39 +9,39 @@ const credly =
 
 const skills = [
   {
-    title: "Automation & development",
-    text: "Building practical software and automated workflows that reduce manual work.",
+    title: "AI, automation & development",
+    text: "Integrating AI into software development and business workflows to build practical operational solutions.",
     tags: [
-      "Advanced Excel",
-      "VBA",
+      "AI integration",
+      "AI-assisted development",
+      "Power Automate",
       "JavaScript",
       "React",
-      "Power Automate",
-      "AI-assisted development",
+      "Advanced Excel & VBA",
     ],
   },
   {
     title: "Data & analytics",
-    text: "Transforming business data into useful, reliable information.",
+    text: "Transforming complex business data into reliable information, automated reporting and operational insights.",
     tags: [
       "SQL",
       "Data engineering",
       "Data analysis",
+      "Data workflows",
       "Reporting",
-      "Forecasting",
       "Data integrity",
     ],
   },
   {
     title: "Process & systems improvement",
-    text: "Reviewing established processes and modernising existing business systems.",
+    text: "Modernising legacy business systems through process redesign, bespoke internal applications and automation.",
     tags: [
-      "Process analysis",
+      "Process improvement",
       "Workflow optimisation",
+      "Intranet applications",
       "Legacy systems",
       "ERP",
       "WMS",
-      "Operations",
     ],
   },
   {
@@ -59,58 +59,105 @@ const skills = [
 const jobs = [
   {
     date: "2026 – Present",
-    title: "Data Engineer",
+    title: "Data & Operations Analyst",
     company: "Sainsbury’s Distribution",
-    description:
-      "Data analysis, process improvement and internal software development within a large-scale distribution environment.",
     details: [
-      "Reviewing established operational processes and identifying opportunities for improvement.",
-      "Developing internal web applications for reporting, inventory management and operational planning.",
-      "Automating manual workflows through advanced Excel, VBA and modern development tools.",
-      "Developing contingency systems to maintain operations during system disruption.",
+      "AI integration, business systems development and operational improvement within a large-scale distribution environment.",
+      "Integrating AI into software development and operational workflows, including bespoke planning and business continuity tools.",
+      "Developing a custom intranet server hosting bespoke, role-specific applications and management portals across the operation.",
+      "Modernising processes built around legacy warehouse systems through Power Automate, automated data workflows and process redesign.",
     ],
     tags: [
-      "Process improvement",
-      "Advanced Excel & VBA",
-      "Data analysis",
+      "AI",
+      "Power Automate",
+      "Excel & VBA",
       "Web applications",
       "Automation",
-      "Warehouse systems",
+      "WMS",
+      "Business continuity",
     ],
+  },
+  {
+    date: "2024 – 2025",
+    title: "MSc Cyber Security — Distinction",
+    company: "University of Westminster",
+    description: "Full-time postgraduate study.",
   },
   {
     date: "2022 – 2024",
     title: "Trading & Operations Manager",
     company: "Sainsbury’s",
-    description:
-      "Retail management, inventory management, labour planning and operational delivery.",
+    details: [
+      "Delivered 5% year-on-year growth in frozen food sales.",
+      "Reduced labour expenditure by 10% and stock shrinkage by 20% year-on-year.",
+      "Achieved 100% compliance in consecutive annual licence-to-trade assessments.",
+    ],
+    tags: [
+      "Team management",
+      "KPIs",
+      "Labour planning",
+      "Stock control",
+      "Compliance",
+    ],
   },
   {
     date: "2021 – 2022",
     title: "Operations Controller",
     company: "Zapi UK",
-    description:
-      "Operational planning, forecasting, performance reporting and industrial data analysis.",
+    details: [
+      "Coordinated commercial electrification projects, including work with JCB.",
+      "Managed customer requirements and quotations for vehicle and industrial equipment electrification.",
+      "Supported commercial relationships and business development.",
+    ],
+    tags: [
+      "Electrification",
+      "Project coordination",
+      "Quotations",
+      "Client relations",
+    ],
   },
   {
-    date: "2020 – 2021",
-    title: "Data Engineer",
+    date: "2021",
+    title: "Operations Analyst",
     company: "Stef & Philips",
-    description:
-      "Business data, software integrations, reporting and process automation.",
+    details: [
+      "Redesigned digital project management workflows across 100+ concurrent construction sites.",
+      "Automated contractor coordination, materials management and investor reporting.",
+      "Led Google Workspace adoption, strengthening data resilience and operational collaboration.",
+    ],
+    tags: [
+      "monday.com",
+      "Google Workspace",
+      "React",
+      "Automation",
+      "Procurement",
+    ],
   },
   {
-    date: "2018 – 2020",
-    title: "Data Analyst",
+    date: "2018 – 2021",
+    title: "Trading Assistant",
     company: "Sainsbury’s",
-    description: "Business reporting, data analysis and operational support.",
+    details: [
+      "Supported retail operations, stock replenishment and product availability.",
+    ],
+    tags: ["Retail", "Stock replenishment", "Customer service"],
   },
   {
     date: "2017 – 2018",
-    title: "SQL Developer",
+    title: "Data Analyst",
     company: "Marks & Spencer",
-    description:
-      "SQL development, database reporting, automation and financial data analysis.",
+    details: [
+      "Automated weekly financial data reconciliation using SQL and VBA, reducing a full day's processing to minutes.",
+      "Investigated and prepared approximately £100,000 in weekly international franchise billing corrections.",
+      "Conducted transaction-level investigations into an estimated £3 million in historical underbilling.",
+    ],
+    tags: [
+      "SQL",
+      "SAP",
+      "Excel & VBA",
+      "Financial analysis",
+      "Data reconciliation",
+    ],
   },
 ];
 
@@ -170,7 +217,7 @@ export default function App() {
     document.title = "Chris Selwood | Data, Systems & Automation";
 
     const description =
-      "Data, automation and process improvement professional in Inverness. Experienced in modernising business systems through data analysis, advanced Excel, VBA and software development.";
+      "My background spans data engineering, software development, management and business operations. I specialise in modernising established business systems through intelligent automation, AI integration, and bespoke software, turning operational challenges into practical solutions.";
 
     let meta = document.querySelector('meta[name="description"]');
 
@@ -598,9 +645,9 @@ export default function App() {
                 marginBottom: "24px",
               }}
             >
-              I specialise in modernising established systems, improving
-              business processes and reducing manual work through advanced
-              Excel, automation and practical software development.
+              I specialise in modernising established business systems through
+              intelligent automation, AI integration, and bespoke software,
+              turning operational challenges into practical solutions.
             </p>
 
             <div className="actions">
@@ -609,6 +656,13 @@ export default function App() {
                   Connect on LinkedIn
                 </a>
               </nav>
+              <a
+                className="button"
+                href="/ChrisSelwoodCV_2027.docx"
+                download="ChrisSelwoodCV_2027.docx"
+              >
+                Download CV
+              </a>
             </div>
           </div>
 
@@ -655,7 +709,7 @@ export default function App() {
 
                     <p className="company">{job.company}</p>
 
-                    <p>{job.description}</p>
+                    {job.description && <p>{job.description}</p>}
 
                     {job.details && (
                       <ul className="job-details">
@@ -747,12 +801,16 @@ export default function App() {
           </div>
 
           <div className="actions">
-            <a className="button" href={linkedin}>
-              Get in touch
+            <a
+              className="button"
+              href="/ChrisSelwoodCV_2027.docx"
+              download="ChrisSelwoodCV_2027.docx"
+            >
+              Download CV
             </a>
 
-            <a className="button outline" href={github}>
-              GitHub
+            <a className="button outline" href={linkedin}>
+              Connect on LinkedIn
             </a>
           </div>
         </section>
